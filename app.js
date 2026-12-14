@@ -222,3 +222,25 @@
   renderPets();
   renderBookings();
 })();
+// Control de accesibilidad visual
+const accessibilityToggle =
+    document.getElementById('accessibility-toggle');
+
+if (accessibilityToggle) {
+    accessibilityToggle.addEventListener('click', () => {
+        const active = document.documentElement
+            .classList.toggle('large-text');
+
+        accessibilityToggle.textContent = active ? 'A−' : 'A+';
+
+        accessibilityToggle.setAttribute(
+            'aria-pressed', String(active)
+        );
+
+        accessibilityToggle.setAttribute(
+            'aria-label',
+            active ? 'Restaurar tamaño del texto'
+                   : 'Aumentar tamaño del texto'
+        );
+    });
+}
