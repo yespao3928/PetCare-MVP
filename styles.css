@@ -127,9 +127,14 @@ p{line-height:1.65}
 @media(max-width:650px){.nav{align-items:flex-start;flex-direction:column;gap:8px;padding:10px 0}.navlinks{width:100%;gap:4px;padding-bottom:5px}.navlinks a{padding:10px 8px;font-size:.9rem}.hero{padding:40px 0}.hero-pets{font-size:48px;opacity:.8}.hero-card{padding:21px;min-height:390px}.hero-tiles{max-width:100%;margin-right:20px}.grid-2,.grid-3,.dashboard,.overview,.compact-form{grid-template-columns:1fr}.section{padding:36px 0}.section-title{align-items:flex-start;flex-direction:column}.booking-item{align-items:flex-start;flex-direction:column}.confirmation-details{grid-template-columns:1fr}.floating-urgent{bottom:13px;right:12px;padding:12px 14px}.footer .container{flex-direction:column}.btn{min-height:48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
+/* Mejoras de usabilidad y accesibilidad */
+
+body {
+    font-size: 17px;
+    line-height: 1.7;
 }
 
-label {
+.form label {
     font-size: 1rem;
     font-weight: 700;
 }
@@ -155,27 +160,10 @@ select:focus-visible {
     outline-offset: 4px;
 }
 
-@media (max-width: 650px) {
-    .navlinks {
-        display: flex;
-        flex-wrap: wrap;
-        overflow: visible;
-        gap: 6px;
-    }
-
-    .navlinks a {
-        font-size: 1rem;
-        padding: 10px;
-    }
-
-    .compact-form {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
 /* Modo de accesibilidad visual */
 
 html.large-text {
-    font-size: 20px;
+    font-size: 22px;
 }
 
 .large-text body {
@@ -185,7 +173,7 @@ html.large-text {
 
 .large-text p,
 .large-text .helper,
-.large-text label,
+.large-text .form label,
 .large-text .booking-meta,
 .large-text .navlinks a {
     font-size: 1rem;
@@ -215,12 +203,31 @@ html.large-text {
     color: #ffffff;
 }
 
+/* Adaptabilidad para dispositivos moviles */
+
 @media (max-width: 650px) {
-    .large-text .hero-tiles {
-        grid-template-columns: 1fr;
+    .navlinks {
+        display: flex;
+        flex-wrap: wrap;
+        overflow: visible;
+        gap: 6px;
     }
-}
+
+    .navlinks a {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .compact-form {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
     .section {
         padding: 28px 0;
+    }
+
+    .large-text .hero-tiles {
+        grid-template-columns: 1fr;
     }
 }
