@@ -172,7 +172,54 @@ select:focus-visible {
         grid-template-columns: 1fr;
         gap: 18px;
     }
+/* Modo de accesibilidad visual */
 
+html.large-text {
+    font-size: 20px;
+}
+
+.large-text body {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.large-text p,
+.large-text .helper,
+.large-text label,
+.large-text .booking-meta,
+.large-text .navlinks a {
+    font-size: 1rem;
+}
+
+.large-text .nav {
+    flex-wrap: wrap;
+}
+
+.large-text .navlinks {
+    flex-wrap: wrap;
+    overflow: visible;
+}
+
+.large-text .compact-form {
+    grid-template-columns: 1fr;
+}
+
+#accessibility-toggle {
+    min-width: 48px;
+    min-height: 48px;
+    font-weight: 800;
+}
+
+#accessibility-toggle[aria-pressed="true"] {
+    background: #207A70;
+    color: #ffffff;
+}
+
+@media (max-width: 650px) {
+    .large-text .hero-tiles {
+        grid-template-columns: 1fr;
+    }
+}
     .section {
         padding: 28px 0;
     }
